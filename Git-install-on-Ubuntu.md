@@ -26,3 +26,6 @@ Copy the output of cat id_rsa.pub
 Paste the above copied outpur into your Github profile -> Settings -> SSH and GPG Keys -> Add new SSH key
 
 
+mvn install:install-file -Dfile="jar path" -DgroupId=com.paytm.pg -DartifactId=checksumKit -Dversion=0.0.1-SNAPSHOT -Dpackaging=jar
+
+
